@@ -3,3 +3,6 @@
 /.github/workflows/ @elesahich @vvvvvoin
 /.github/actions/ @elesahich @vvvvvoin
 /.github/CODEOWNERS @elesahich @vvvvvoin
+# gitleaks 설정(검사 예외 목록)도 같은 사람이 승인한다 — PR이 예외를 같이 넣어 검사를 피하지 못하게.
+/.gitleaks.toml @elesahich @vvvvvoin
+/.gitleaksignore @elesahich @vvvvvoin
